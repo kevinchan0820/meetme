@@ -1,3 +1,39 @@
 # meetme
 
-Initial public preview is being assembled. Do not use this placeholder as an installed skill.
+**Let AI get to know you.**
+
+Introduce yourself once, then reuse the personal context you choose to share. meetme is an Agent Skill for people who want a new AI to understand their needs without writing a long prompt.
+
+## Start
+
+1. Load the `meetme` folder in an Agent Skills-compatible host. If the host does not support installing skills, provide [SKILL.md](SKILL.md), [the domain guide](references/domains.md) and [the profile template](assets/USER-template.md) as documents, then ask the AI to follow the interview.
+2. Say **"Start meetme. Help my AI get to know me."**
+3. Choose what AI should help with, how involved it should be, and the desired depth for each topic.
+4. Answer by selecting options where supported, or use voice or text. Skip anything you do not want to disclose.
+5. Review and export your approved `USER.md`. Give it to another AI only if you want to share the included data.
+
+繁體中文：直接講「開始 meetme，幫 AI 認識我」，再揀用途、分享範圍同了解深度。
+
+## Your choice
+
+| Depth | Meaning |
+|---|---|
+| L0 | Do not collect this topic |
+| L1 | Basic useful context |
+| L2 | Goals, preferences and constraints |
+| L3 | Relevant experiences, reasons and examples |
+
+You can select a different depth for each of 12 topics. You do not need to complete all topics. No account, API key or external service is required by the skill. Real buttons, file export and memory depend on the host.
+
+## Privacy
+
+The public repository contains instructions and fictional examples, not user profiles. Keep your personal profile outside this repository. Do not upload secrets, identifying documents, payment details or private third-party information. An AI provider's own retention and privacy settings still apply. A profile is context, not permission for AI to act.
+
+## Status
+
+v0.1.0 public preview. See [evaluation cases](evals/evals.json) and [validation notes](evals/README.md). Independent model evaluations, native installation, actual button interaction, cross-host transfer and human usability are not yet verified. The owner has not selected a distribution license; public visibility does not by itself grant a software license.
+
+## References
+
+- [Agent Skills specification](https://agentskills.io/specification)
+- [Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) (authoring methodology, not a runtime dependency).

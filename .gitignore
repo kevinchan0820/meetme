@@ -1,0 +1,7 @@
+# Personal data must stay outside the public skill repository.
+USER.md
+**/USER.md
+meetme-checkpoint.md
+**/meetme-checkpoint.md
+.env
+.env.*
