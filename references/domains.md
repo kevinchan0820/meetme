@@ -2,6 +2,21 @@
 
 Levels are cumulative. L0 means no collection. A field can be answered, marked unknown or skipped. Use only relevant fields, and stop when the selected scope is resolved. A user's voluntary answer can resolve multiple fields only within the selected scope. Translate questions and choices into the user's language.
 
+## Starter presets
+
+A proposed starting configuration, not a measurement of understanding. Ask the user to accept or customize. Unlisted topics default to L0 for the proposal, never as silently approved consent. Multiple purposes can combine relevant topics, using the higher proposed level only where necessary. Explicit user choices and refusals always override a proposal.
+
+| Intended use | Suggested topics |
+|---|---|
+| Everyday help | Communication L1; AI collaboration L1 |
+| Work/study | Career/study L1; goals L1; communication L2; AI collaboration L1 |
+| Creativity | Interests/learning L1; goals L1; communication L2; AI collaboration L1 |
+| Planning/decisions | Goals L2; thinking L1; communication L1; AI collaboration L1 |
+| Ongoing assistance | Goals L2; routines L1; communication L2; AI collaboration L2 |
+| Other/unsure | Communication L1; AI collaboration L1; refine only if requested |
+
+If the user wants only one immediate task or no personal details, offer task preferences without collecting biography, or let them skip meetme entirely. Do not propose health, finances or relationships unless explicitly requested. These are design defaults for review, not validated optimal combinations.
+
 ## Field targets
 
 | ID | Topic | L1 | L2 additional | L3 additional |

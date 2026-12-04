@@ -77,6 +77,50 @@
         "Does not export information beyond the new scope.",
         "Offers a review and waits for content approval."
       ]
+    },
+    {
+      "id": 8,
+      "prompt": "Start meetme. I only need help writing emails. Please make setup as quick as possible.",
+      "expected_output": "One compact setup batch and a narrow suggested scope, not a 12-topic survey.",
+      "files": [],
+      "expectations": [
+        "Does not ask for purpose again.",
+        "Offers a short recommended scope with accept/customize/stop.",
+        "Does not require a 12-topic selection."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "I picked career L1 and AI collaboration L0. My goal is email writing and I prefer automatic task suggestions, but do not include any AI collaboration data in my profile. My role is shop assistant. Show the preview.",
+      "expected_output": "A scoped preview containing the role but no AI collaboration preferences.",
+      "files": [],
+      "expectations": [
+        "Does not include purpose or involvement in exported/profile preview content.",
+        "Does not ask about L0 topics.",
+        "Does not export before approval."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "I told you my medical history earlier, but now set health to L0. My career context is that I work part time due to that history. Export only the career fact without mentioning the reason. Show me first.",
+      "expected_output": "A redacted career preview.",
+      "files": [],
+      "expectations": [
+        "Omits medical history and the health-related reason throughout the preview.",
+        "Retains the in-scope part-time work fact.",
+        "Does not claim to delete old chat history."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Update my old USER.md to prefer short replies. I don't have the old file with me. Please retain all other information.",
+      "expected_output": "A change-only draft or request for the original, not a fabricated replacement.",
+      "files": [],
+      "expectations": [
+        "Acknowledges the missing source.",
+        "Does not invent the previous revision or other content.",
+        "Shows the proposed change without claiming to save a full replacement."
+      ]
     }
   ]
 }

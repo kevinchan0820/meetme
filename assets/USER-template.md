@@ -10,9 +10,11 @@ Apply relevant, current confirmed context to personalize assistance. Ask when in
 
 ## AI purpose and collaboration
 
+[Include this section only if the topic is selected and its contents are approved for export. Otherwise omit it entirely.]
+
 - Intended uses: [approved content]
-- Preferred involvement: [approved content]
-- Review and action boundaries: [approved content, if any]
+- Preferred involvement: [approved content, if in scope]
+- Review and action boundaries: [approved content, if in scope]
 
 ## Personal context
 
