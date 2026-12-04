@@ -41,7 +41,7 @@ The public repository contains instructions and fictional examples, not user pro
 
 ## Status
 
-v0.1.1 public preview. See [evaluation cases](evals/evals.json), [author walkthroughs](evals/author-walkthrough.md) and [validation notes](evals/README.md). Independent model evaluations, native installation, actual button interaction, cross-host transfer and human usability are not yet verified. The owner has not selected a distribution license; public visibility does not by itself grant a software license.
+v0.1.1 public preview. See [evaluation cases](evals/evals.json), [author walkthroughs](evals/author-walkthrough.md) and [validation notes](evals/README.md). Independent model evaluations, native installation, actual button interaction, cross-host transfer and human usability are not yet verified. The skill and its repository documentation are available under the [MIT License](LICENSE). Personal profiles created by users are not part of this repository and are not licensed by this notice.
 
 ## References
 

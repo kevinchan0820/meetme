@@ -1,6 +1,7 @@
 ---
 name: meetme
 description: Guide users through a short, adaptive, privacy-controlled introduction to personalize an AI assistant and create or update a portable USER.md profile. Use when a user wants AI to get to know them, set up a new personal assistant, move their personal context between AIs, or revise their approved profile. Do not use for terminal whoami commands, unrelated identity questions, or profiling another person.
+license: MIT
 metadata:
   version: "0.1.1"
 ---
